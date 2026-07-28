@@ -94,11 +94,15 @@ python -m pytest
 
 ## 📚 Learn More — Free Excel Tutorials
 
-Level up your Excel and automation skills with free, practical guides at
-**[ExcelGuru.io](https://excelguru.io/category/tutorials/)** — formulas, automation,
-VBA, and more.
+Prefer to do the lookup inside Excel itself? These free step-by-step guides on
+ExcelGuru.io cover the formulas this tool automates:
 
-👉 **[Browse all free Excel tutorials on ExcelGuru.io »](https://excelguru.io/category/tutorials/)**
+- 📘 [VLOOKUP — Step-by-Step Guide](https://excelguru.io/tutorials/vlookup-step-by-step-guide/)
+- ⚖️ [XLOOKUP vs VLOOKUP — Which One Should You Use, and When?](https://excelguru.io/tutorials/xlookup-vs-vlookup-which-one-should-you-use-and-when/)
+
+And for more — formulas, automation, and VBA — browse the full library:
+
+👉 **[All free Excel tutorials on ExcelGuru.io »](https://excelguru.io/category/tutorials/)**
 
 ## License
 
