@@ -11,7 +11,7 @@ one command, with `left`, `inner`, `right`, and `outer` join types.
 Built for the everyday lookup: *"add each customer's name and city to the orders."*
 
 > 📖 **New here?** Read the full step-by-step guide:
-> [How to Join Two Excel Files (VLOOKUP in Python)](https://excelguru.io/category/tutorials/) on ExcelGuru.io.
+> [How to Join Two Excel Files (VLOOKUP in Python)](https://excelguru.io/tutorials/join-two-excel-files-by-a-key-column-vlookup-in-python/) on ExcelGuru.io.
 
 ## Features
 
